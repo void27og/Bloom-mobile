@@ -1,6 +1,10 @@
 packages:
   - "."
 
+allowBuilds:
+  '@shopify/react-native-skia': true
+  dtrace-provider: false
+
 onlyBuiltDependencies:
   - '@shopify/react-native-skia'
   - dtrace-provider
